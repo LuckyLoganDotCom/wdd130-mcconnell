@@ -81,3 +81,94 @@ footer p {
 .gallery-grid img {
   width: 100%;
 }
+
+
+/* collections page CSS */
+
+
+#new-releases {
+    padding: 2rem;
+}
+
+#new-releases h1 {
+    text-align: center;
+}
+
+
+#new-releases-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 216px 216px;
+    gap: 10px;
+    width: 600px;
+    margin: 0 auto;
+}
+
+.collections-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#big-book {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+#pricing-plans {
+    width: 90%;
+    max-width: 1000px;
+    margin: 3rem auto;
+    text-align: center;
+}
+
+#pricing-chart {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.pricing {
+    border: 1px solid #10002B;
+    border-radius: 5px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.pricing h3 {
+    font-size: 1.8rem;
+}
+
+.pricing ul {
+    text-align: left;
+    font-size: 0.85rem;
+    padding-left: 1.2rem;
+}
+
+.pricing button {
+    background-color: #9D4EDD;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+
+.pricing-toggle {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.pricing-toggle button {
+    padding: 0.5rem 1rem;
+    border: 1px solid #10002B;
+    background-color: white;
+    color: #10002B;
+}
+
+.pricing-toggle button:first-child {
+    background-color: #10002B;
+    color: white;
+}
