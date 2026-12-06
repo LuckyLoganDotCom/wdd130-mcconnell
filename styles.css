@@ -55,8 +55,15 @@ footer p {
   padding: 3rem 2rem;
 }
 
-.hero div, .hero img {
-  width: 50%;
+.hero div {
+  flex: 1;
+}
+
+
+.hero img {
+  width: 280px;
+  max-width: 40%;
+  height: auto;
 }
 
 .button {
@@ -75,11 +82,14 @@ footer p {
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 0.5rem;
+  gap: 1rem;
+  max-width: 600px
+  margin: 0 auto;
 }
 
 .gallery-grid img {
   width: 100%;
+  height: auto; 
 }
 
 
